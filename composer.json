@@ -2,9 +2,10 @@
     "name": "exora/app",
     "description": "Exora application",
     "type": "project",
-    "license": "proprietary",
+    "license": "MITx",
     "require": {
         "php": "^8.2",
+        "exora/exora": "^1.0",
         "exora/ai": "^1.0",
         "exora/auth": "^1.0",
         "exora/cache": "^1.0",

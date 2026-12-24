@@ -5,6 +5,35 @@ Semua perubahan penting proyek ini dicatat di file ini.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versi mengikuti [Semantic Versioning](https://semver.org/).
 Gunakan hanya bagian **Ditambah**, **Diubah**, **Diperbaiki**, dan **Dihapus**.
 
+## [Unreleased]
+
+## [1.2.0] - 2026-12-24
+
+Butuh `exora/exora` 1.2.
+
+### Ditambah
+
+- `composer create-project` menjalankan `php exora install` (`--preset`,
+  `--db`); akun contoh lewat `php exora db:seed` saat `APP_ENV=local`.
+- Menu samping yang bisa ditutup di HP, topbar dengan menu user, riwayat
+  aktivitas akun, serta komponen `table` dan `modal`.
+- Dasbor, profil (nama, email, foto), ganti password, keluarkan perangkat
+  lain, dan hapus akun. Batas foto 2 MB; pastikan `upload_max_filesize` di
+  `php.ini` minimal sebesar itu.
+- Halaman akun: daftar, masuk ("ingat saya"), lupa dan atur ulang password,
+  serta dasbor. Jalankan `php exora migrate`, dan isi `APP_URL` dan `MAIL_*`
+  di `.env` agar email reset terkirim.
+- Tampilan dasar hitam-putih: `public/css/app.css`, mode terang/gelap, layout, komponen formulir, halaman error 403, 404, 419, 429, dan 500, serta `lang/en.php`.
+- `config/filesystems.php`, `config/mail.php`, dan folder `storage/app`.
+- Koneksi `pgsql` di `config/database.php`.
+- Alias middleware `guest` dan `retry_after` di `config/queue.php`.
+
+### Diubah
+
+- `bootstrap/app.php` dan `exora` jadi ringkas: provider dan command bawaan didaftarkan framework.
+- Route memakai `Route::get()`.
+- PHP minimal 8.3. PHP 8.2 tidak lagi didukung.
+
 ## [1.0.2] - 2026-12-23
 
 ### Ditambah

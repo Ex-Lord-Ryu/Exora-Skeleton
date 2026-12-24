@@ -1,0 +1,3 @@
+
+# Templates hold no <?php tags, so GitHub would guess "Hack"
+*.exo.php    linguist-language=PHP

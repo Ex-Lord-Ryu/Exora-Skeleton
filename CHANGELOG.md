@@ -5,6 +5,24 @@ Semua perubahan penting proyek ini dicatat di file ini.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versi mengikuti [Semantic Versioning](https://semver.org/).
 Gunakan hanya bagian **Ditambah**, **Diubah**, **Diperbaiki**, dan **Dihapus**.
 
+## [1.7.0] - 2026-12-28
+
+### Ditambah
+
+- Test untuk hapus akun, sambungan akun sosial, dan perubahan role.
+
+### Diubah
+
+- Payload tabel `jobs` dan `failed_jobs` memakai `longText`.
+
+### Diperbaiki
+
+- Admin terakhir tidak bisa menghapus akunnya selama masih ada pengguna lain.
+- Memutus akun sosial meminta password.
+- Perubahan role tidak lagi mencatat perangkat dan IP admin.
+
+Membutuhkan `exora/exora` 1.7.
+
 ## [1.6.0] - 2026-12-28
 
 ### Diubah
